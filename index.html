@@ -1,0 +1,497 @@
+﻿﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Healthy Stop | Nutritious Fresh Meals in Lucknow</title>
+    <meta name="description"
+        content="Order fresh, nutritious, and low-cost Indian meals in Lucknow. Direct delivery from our cloud kitchen to bypass platform fees.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        forest: '#1B5E20',
+                        earth: '#FDFBF7',
+                        accent: '#2E7D32',
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        heading: ['Outfit', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .smooth-shadow {
+            box-shadow: 0 10px 30px -10px rgba(27, 94, 32, 0.1);
+        }
+
+        .sticky-footer-btn {
+            transition: transform 0.2s ease;
+        }
+
+        .sticky-footer-btn:active {
+            transform: scale(0.95);
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #FDFBF7;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #1B5E20;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body class="bg-earth text-gray-800 font-sans selection:bg-forest selection:text-white">
+
+    <!-- Navigation -->
+    <nav
+        class="fixed top-0 left-0 right-0 z-50 glass-card px-6 py-4 flex justify-between items-center max-w-7xl mx-auto mt-4 rounded-2xl mx-4 sm:mx-auto">
+        <div class="flex items-center gap-2">
+            <div class="bg-forest p-2 rounded-lg">
+                <i data-lucide="leaf" class="text-white w-5 h-5"></i>
+            </div>
+            <span class="font-heading font-extrabold text-forest text-xl tracking-tight">THE HEALTHY STOP</span>
+        </div>
+        <div class="hidden md:flex items-center gap-6 font-medium text-forest/80">
+            <a href="#why-us" class="hover:text-forest transition-colors">Why Direct?</a>
+            <a href="#menu" class="hover:text-forest transition-colors">Menu</a>
+            <a href="#contact" class="hover:text-forest transition-colors">Contact</a>
+        </div>
+        <a href="tel:9044497001"
+            class="bg-forest text-white px-5 py-2.5 rounded-full font-bold flex items-center gap-2 hover:bg-forest/90 transition-all hover:shadow-lg shadow-forest/20">
+            <i data-lucide="phone" class="w-4 h-4"></i>
+            <span class="hidden sm:inline">Call Now</span>
+        </a>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="pt-32 pb-16 px-6 max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-12">
+        <div class="flex-1 space-y-8 text-center lg:text-left">
+            <div
+                class="inline-flex items-center gap-2 bg-forest/10 px-4 py-2 rounded-full text-forest font-semibold text-sm">
+                <span class="relative flex h-2 w-2">
+                    <span
+                        class="animate-ping absolute inline-flex h-full w-full rounded-full bg-forest opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-2 w-2 bg-forest"></span>
+                </span>
+                Cloud Kitchen Aliganj & Mahanagar
+            </div>
+            <h1 class="font-heading font-extrabold text-5xl md:text-6xl lg:text-7xl text-gray-900 leading-tight">
+                Healthy Meals, <br><span class="text-forest">Desi Heart.</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-600 max-w-xl mx-auto lg:mx-0 font-medium">
+                Freshly prepared nutritious meals delivered fresh in Lucknow. No platform fees, just pure quality.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                <button
+                    onclick="window.location.href='https://wa.me/919044497001?text=Hi%20The%20Healthy%20Stop!%20I%20want%20to%20place%20an%20order%20from%20your%20website.'"
+                    class="bg-[#25D366] text-white px-8 py-4 rounded-2xl font-bold text-lg flex items-center justify-center gap-3 hover:shadow-xl hover:shadow-green-500/20 transition-all">
+                    <i data-lucide="message-circle" class="w-6 h-6"></i>
+                    Order on WhatsApp
+                </button>
+                <a href="tel:9044497001"
+                    class="border-2 border-forest text-forest px-8 py-4 rounded-2xl font-bold text-lg flex items-center justify-center gap-3 hover:bg-forest hover:text-white transition-all">
+                    <i data-lucide="phone-call" class="w-6 h-6"></i>
+                    Direct Call
+                </a>
+            </div>
+        </div>
+        <div class="flex-1 relative">
+            <div class="absolute inset-0 bg-forest/5 rounded-[40px] rotate-3 -translate-y-4 translate-x-4"></div>
+            <img src="images/g9tlhdfneavk8zalefro.jpg" alt="Healthy Sprouts Chaat"
+                class="relative rounded-[40px] shadow-2xl w-full h-auto object-cover aspect-[4/3]">
+            <div class="absolute -bottom-6 -left-6 glass-card p-6 rounded-2xl shadow-xl hidden md:block">
+                <div class="flex items-center gap-4">
+                    <div class="bg-forest/10 p-3 rounded-xl">
+                        <i data-lucide="truck" class="text-forest w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <p class="text-xs uppercase tracking-wider text-forest/70 font-bold">Fast Delivery</p>
+                        <p class="font-bold text-gray-900">Aliganj & Mahanagar</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Why Order Direct Section -->
+    <section id="why-us" class="py-24 bg-white px-6">
+        <div class="max-w-7xl mx-auto space-y-16">
+            <div class="text-center space-y-4">
+                <h2 class="font-heading font-extrabold text-4xl text-gray-900">Why Order Direct?</h2>
+                <p class="text-gray-500 max-w-2xl mx-auto">Support local business and get better value by bypassing
+                    aggregator commissions.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Info Card 1 -->
+                <div class="bg-earth p-8 rounded-3xl space-y-4 border border-forest/10 smooth-shadow">
+                    <div class="bg-forest w-14 h-14 rounded-2xl flex items-center justify-center text-white">
+                        <i data-lucide="indian-rupee" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl">Better Prices</h3>
+                    <p class="text-gray-600 leading-relaxed">Save up to 30% on your orders by avoiding Zomato and Swiggy
+                        platform fees and hidden costs.</p>
+                </div>
+                <!-- Info Card 2 -->
+                <div class="bg-earth p-8 rounded-3xl space-y-4 border border-forest/10 smooth-shadow">
+                    <div class="bg-forest w-14 h-14 rounded-2xl flex items-center justify-center text-white">
+                        <i data-lucide="flame" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl">Freshly Prepared</h3>
+                    <p class="text-gray-600 leading-relaxed">Every meal is cooked only after you order. No pre-packaged
+                        or stale food, guaranteed fresh.</p>
+                </div>
+                <!-- Info Card 3 -->
+                <div class="bg-earth p-8 rounded-3xl space-y-4 border border-forest/10 smooth-shadow">
+                    <div class="bg-forest w-14 h-14 rounded-2xl flex items-center justify-center text-white">
+                        <i data-lucide="heart-handshake" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl">Personalized Service</h3>
+                    <p class="text-gray-600 leading-relaxed">Talk directly to us for customizations. We take extra care
+                        of your health and taste preferences.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Today's Specialty -->
+    <section class="py-24 px-6 bg-earth">
+        <div class="max-w-7xl mx-auto flex flex-col lg:flex-row-reverse items-center gap-16">
+            <div class="flex-1 space-y-8">
+                <div class="text-forest font-bold tracking-widest uppercase text-sm">Today's Specialty</div>
+                <h2 class="font-heading font-extrabold text-4xl text-gray-900 leading-tight">Must-Try: Desi Chana &
+                    Bajra Ghughree</h2>
+                <p class="text-lg text-gray-600 leading-relaxed">
+                    Our signature breakfast dish. Slow-cooked desi chana paired with nutritious bajra, seasoned with
+                    roasted cumin and fresh coriander. It's the ultimate energy booster for your mornings in Lucknow.
+                </p>
+                <div class="flex items-center gap-6">
+                    <span class="text-3xl font-extrabold text-forest">&#8377;129</span>
+                    <button onclick="orderWhatsApp('Ghughree Chaat (Desi Chana & Bajra)')"
+                        class="bg-forest text-white px-8 py-4 rounded-2xl font-bold flex items-center gap-3 hover:shadow-xl hover:shadow-forest/20 transition-all">
+                        <i data-lucide="shopping-basket" class="w-6 h-6"></i>
+                        Order Specialty
+                    </button>
+                </div>
+            </div>
+            <div class="flex-1 relative">
+                <div class="absolute -inset-4 bg-forest/5 rounded-[40px] -rotate-2"></div>
+                <img src="images/bfb84bd0962e5b80018522535b64351d.jpg" alt="Ghughree Chaat"
+                    class="relative rounded-[40px] shadow-2xl w-full h-[400px] object-cover">
+            </div>
+        </div>
+    </section>
+    <!-- Menu Section -->
+    <section id="menu" class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row justify-between items-end gap-6 mb-12">
+            <div class="space-y-4">
+                <h2 class="font-heading font-extrabold text-4xl text-gray-900">Explore Our Menu</h2>
+                <div class="h-1.5 w-24 bg-forest rounded-full"></div>
+            </div>
+            <p class="text-forest/70 font-bold bg-forest/5 px-4 py-2 rounded-lg italic text-right">
+                *Be patient while ordering please
+            </p>
+        </div>
+
+        <!-- Menu Categories -->
+        <div class="space-y-16" id="menu-container">
+            <!-- JavaScript will populate this -->
+        </div>
+    </section>
+
+    <!-- Social / Instagram Vibe -->
+    <section class="py-24 bg-forest px-6 text-white overflow-hidden">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div class="space-y-8">
+                <h2 class="font-heading font-extrabold text-4xl md:text-5xl leading-tight">Join Our Healthy
+                    <br>Community on Insta
+                </h2>
+                <p class="text-forest-100/80 text-lg leading-relaxed">Check out our daily specials, kitchen hygiene, and
+                    customer reviews. We love sharing how we cook!</p>
+                <div class="flex items-center gap-4">
+                    <a href="https://instagram.com/thehealthystoplko" target="_blank"
+                        class="bg-white text-forest px-8 py-4 rounded-2xl font-bold flex items-center gap-3 hover:bg-gray-100 transition-all group">
+                        @thehealthystoplko
+                        <i data-lucide="external-link"
+                            class="w-4 h-4 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="relative grid grid-cols-2 gap-4">
+                <div class="space-y-4 mt-8">
+                    <div
+                        class="bg-white/10 aspect-square rounded-3xl overflow-hidden backdrop-blur-sm border border-white/20 flex items-center justify-center">
+                        <i data-lucide="instagram" class="w-12 h-12 opacity-50"></i>
+                    </div>
+                    <div
+                        class="bg-white/10 aspect-square rounded-3xl overflow-hidden backdrop-blur-sm border border-white/20 flex items-center justify-center">
+                        <i data-lucide="star" class="w-12 h-12 opacity-50"></i>
+                    </div>
+                </div>
+                <div class="space-y-4">
+                    <div
+                        class="bg-white/10 aspect-square rounded-3xl overflow-hidden backdrop-blur-sm border border-white/20 flex items-center justify-center text-center p-6">
+                        <p class="font-heading font-bold italic">"Best Ghughree in Lucknow!"</p>
+                    </div>
+                    <div
+                        class="bg-white/10 aspect-square rounded-3xl overflow-hidden backdrop-blur-sm border border-white/20 flex items-center justify-center">
+                        <i data-lucide="chef-hat" class="w-12 h-12 opacity-50"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-white pt-24 pb-32 px-6">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12 border-b border-gray-100 pb-16">
+            <div class="space-y-6">
+                <div class="flex items-center gap-2">
+                    <div class="bg-forest p-2 rounded-lg">
+                        <i data-lucide="leaf" class="text-white w-5 h-5"></i>
+                    </div>
+                    <span class="font-heading font-extrabold text-forest text-2xl tracking-tight">THE HEALTHY
+                        STOP</span>
+                </div>
+                <p class="text-gray-500 font-medium">Serving health and happiness across Aliganj and Mahanagar, Lucknow.
+                </p>
+            </div>
+            <div class="space-y-6">
+                <h4 class="font-heading font-bold text-gray-900 uppercase tracking-widest text-sm">Quick Links</h4>
+                <div class="flex flex-col gap-3 font-medium text-gray-600">
+                    <a href="#why-us" class="hover:text-forest transition-colors w-fit">Benefit of Direct Order</a>
+                    <a href="#menu" class="hover:text-forest transition-colors w-fit">Full Menu</a>
+                    <a href="tel:9044497001" class="hover:text-forest transition-colors w-fit">Call 9044497001</a>
+                </div>
+            </div>
+            <div class="space-y-6">
+                <h4 class="font-heading font-bold text-gray-900 uppercase tracking-widest text-sm">Our Location</h4>
+                <div class="flex items-start gap-3 text-gray-600 font-medium">
+                    <i data-lucide="map-pin" class="text-forest w-5 h-5 mt-1"></i>
+                    <p>Aliganj / Mahanagar Area,<br>Lucknow, Uttar Pradesh - 226024</p>
+                </div>
+            </div>
+        </div>
+        <div
+            class="max-w-7xl mx-auto pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-gray-400 font-medium text-sm">
+            <p>&copy; 2024 The Healthy Stop. Built to Health.</p>
+            <div class="flex gap-6">
+                <a href="#" class="hover:text-forest transition-colors">Privacy Policy</a>
+                <a href="#" class="hover:text-forest transition-colors">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Sticky Footer Bar -->
+    <div class="md:hidden fixed bottom-6 left-6 right-6 z-50 flex gap-3">
+        <button
+            onclick="window.location.href='https://wa.me/919044497001?text=Hi%20The%20Healthy%20Stop!%20I%20want%20to%20order%20from%20your%20website.'"
+            class="sticky-footer-btn flex-1 bg-[#25D366] text-white py-4 rounded-2xl font-bold flex items-center justify-center gap-2 shadow-2xl">
+            <i data-lucide="message-circle" class="w-5 h-5"></i>
+            WhatsApp
+        </button>
+        <a href="tel:9044497001"
+            class="sticky-footer-btn flex-1 bg-forest text-white py-4 rounded-2xl font-bold flex items-center justify-center gap-2 shadow-2xl">
+            <i data-lucide="phone" class="w-5 h-5"></i>
+            Call Now
+        </a>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Menu Data
+        const menuData = [
+            {
+                category: "Healthy Hub",
+                items: [
+                    { name: "Thepla With Chutney (2pcs)", price: 129, desc: "Indian traditional nutritional food made of gram flour with methi and a special Lucknowi taste.", img: "images/a92540ccf9cfcba887c5f90878b238eb.jpg" },
+                    { name: "Poha Lakhnavi (250gm Approx)", price: 145, desc: "Loaded with sweet, salty, lemony flavors, groundnut, curry leaves and bhujia for a special taste.", img: "images/wctvvewqyol9wnw5x9rq.jpg" },
+                    { name: "Egg Half Fry (2 Egg)", price: 119, desc: "A perfect combination of golden half-fried eggs that will tantalize your taste buds with delightful flavors.", img: "images/fhsrc4agrxq98cxqryg9.jpg" },
+                    { name: "Upma (220gm Approx)", price: 119, desc: "Traditional South Indian dish made from semolina, seasoned with mustard seeds and curry leaves, warm and comforting.", img: "images/upma_generated_png_1772360980579.png" },
+                    { name: "Egg Bhurji (2 Egg) w/ Roti (2)", price: 149, desc: "Classic Indian scrambled eggs cooked with onions, tomatoes and spices, served with fresh tawa roti.", img: "images/joiao9c5ir5dtuqhwt11.jpg" },
+                    { name: "Sweet Corn Chat (100gm Approx)", price: 159, desc: "Sweet corn kernels mixed with spices, tangy lemon juice and crunchy veggies  -  sweet, spicy and sour.", img: "images/sweet_corn_chat_generated_final_png_1772386380729.png" },
+                    { name: "Dal Ke Fare (150gm Approx)", price: 129, desc: "Delectable Indian snack made by grinding soaked lentils with spices, stuffed into dough and steamed.", img: "images/63959d5c26fbb9bb4809a033426b145e.jpg" },
+                    { name: "Boiled Egg (4 Pc)", price: 174, desc: "Simple yet satisfying, boiled to perfection. A convenient source of protein and essential nutrients.", img: "images/aipfokhh6xcxorwx8mvf.jpg" },
+                    { name: "Masala Oats (250gm Approx)", price: 149, desc: "Hearty oats simmered in a spicy blend of aromatic spices, cooked to perfection. Flavorful and filling.", img: "images/zo5xoo0d0cgfuo2jz1qw.jpg" },
+                    { name: "Mixed Sprout Chaat (140gm Approx)", price: 109, desc: "A healthy protein-rich salad of mixed sprouted grains and pulses with fresh-cut veggies and lemon.", img: "images/g9tlhdfneavk8zalefro.jpg" },
+                    { name: "Fried Idli With Sambhar (2 Pc)", price: 139, desc: "Crispy cubes of steamed idli tossed with mustard seeds, chilies & aromatic spices. Perfect tea-time snack.", img: "images/d10iuwya57lubgp0lev7.jpg" },
+                    { name: "Arogya Daliya Mix Veg", price: 147, desc: "Hearty cracked wheat cooked with tomatoes, carrots, peas, seasoned with cumin & turmeric. No masalas added.", img: "images/1e97c7f5b595947e13aa9068bdc3e57e.jpg" },
+                    { name: "Desi Chana Sprout (140gm)", price: 109, desc: "Sprouted chickpeas with juicy lemon juice and crisp fresh-cut vegetables. Rich in protein, fiber & vitamins.", img: "images/bfb84bd0962e5b80018522535b64351d.jpg" },
+                    { name: "Sattu Paratha With Chutney", price: 149, desc: "Whole wheat paratha stuffed with roasted gram flour & spices. Rich nutty flavor, delicious and nutritious.", img: "images/f543e2db0fe88bbe62a0ba5120d6a93d.jpg" },
+                    { name: "Lemon Rice", price: 119, desc: "Fragrant rice tempered with lemon juice, curry leaves, mustard seeds, and roasted peanuts.", img: "images/lemon_rice.png" },
+                    { name: "Moong Dal Sprout (120gm)", price: 109, desc: "Sprouted mung beans tossed with fresh-cut veggies and lemon juice. Crunchy, flavorful, protein-rich.", img: "images/cvhcljuyxmxp15cexy02.jpg" },
+                    { name: "Makkua Paratha (2pcs)", price: 129, desc: "Benefits of makkah and bathua leaves in a paratha, perfect for healthy food lovers. Our Special.", img: "images/makkua_paratha.png" },
+                    { name: "Sabudana Khichdi", price: 169, desc: "Non-sticky sago pearls cooked with peanuts, potatoes, and green chillies. A popular fasting dish.", img: "images/sabudana_khichdi_generated_png_1772361039616.png" },
+                    { name: "Vegetable Fara with Chutney", price: 149, desc: "Traditional steamed vegetable dumplings made with rice flour, seasoned with local spices.", img: "images/vegetable_fara_generated_png_1772361055034.png" }
+                ]
+            },
+            {
+                category: "Pocket Friendly Breakfast",
+                items: [
+                    { name: "Egg Omelette 2 (Egg) w/ Paratha (2)", price: 149, desc: "Hearty Indian breakfast  -  fluffy 2-egg omelette served with buttery paratha bread.", img: "images/dmkptk7oziihkqeyq1bg.jpg" },
+                    { name: "Chana Dal Paratha w/ Chutney", price: 139, desc: "Stuffed paratha made with whole wheat dough, chana dal and spices, served with chutney.", img: "images/f543e2db0fe88bbe62a0ba5120d6a93d.jpg" },
+                    { name: "Matar Paratha (Green Pea)", price: 159, desc: "Delicious flaky Indian flatbread filled with spiced green peas, served with chutney.", img: "images/gnf18hlzdhnbczm9o3y5.jpg" },
+                    { name: "Aloo Paratha With Chutney", price: 99, desc: "Indian flatbread filled with spicy mashed potato, crispy exterior and soft savory interior.", img: "images/p0etl8ywojtl79ou1uj3.jpg" },
+                    { name: "Puri With Sabji (4 Pc)", price: 159, desc: "Puffed crispy fried bread served with chole and aloo sabji. Classic Indian meal.", img: "images/iuibohcgcn8mezojffwf.jpg" },
+                    { name: "Indori Poha (250gm/450ml)", price: 149, desc: "Classic Indori style poha topped with sev, onion, coriander and a squeeze of lemon.", img: "images/wctvvewqyol9wnw5x9rq.jpg" },
+                    { name: "Idli (2 Pc) With Sambhar", price: 65, desc: "Soft steamed rice cakes  -  light and nutritious South Indian breakfast, served with chutney.", img: "images/d10iuwya57lubgp0lev7.jpg" },
+                    { name: "Bun Maska (1 pc)", price: 65, desc: "Fresh buttery bun slathered with maska (butter), a classic Irani cafe favorite.", img: "images/orgbkaasmsw390iqu2oj.jpg" },
+                    { name: "Gobhi Paratha (Small 2Pc)", price: 139, desc: "Cauliflower stuffed parathas made with whole wheat dough, lightly spiced and pan-fried.", img: "images/f543e2db0fe88bbe62a0ba5120d6a93d.jpg" },
+                    { name: "Sabji Roti (Homely Veg)", price: 119, desc: "Simple homestyle tawa roti served with mixed vegetable curry. Low spice, home-cooked comfort.", img: "images/sabji_roti.png" },
+                    { name: "Masala Poha (250gm/450ml)", price: 149, desc: "Spiced poha with peanuts, curry leaves, onions and a hint of lemon. Hearty and healthy.", img: "images/wctvvewqyol9wnw5x9rq.jpg" }
+                ]
+            },
+            {
+                category: "Snacks",
+                items: [
+                    { name: "Ghughri Chaat (Brown Chana)", price: 129, desc: "Traditional Lucknowi street food  -  spiced brown chana with onions, lemon, green chilli and coriander.", img: "images/bfb84bd0962e5b80018522535b64351d.jpg" },
+                    { name: "Plain Maggi", price: 99, desc: "Everyone's favorite 2-minute comfort noodles, cooked to perfection with masala.", img: "images/rfydt6fgrsw0alonkyoh.jpg" },
+                    { name: "Bread Omelette (2 Egg)", price: 129, desc: "Fluffy 2-egg omelette stuffed between toasted bread slices with onion, tomato and spices.", img: "images/dmkptk7oziihkqeyq1bg.jpg" },
+                    { name: "Ghughri w/ Bajra & Chana", price: 129, desc: "Healthy mix of bajra (millet) and desi chana, spiced with local Lucknowi masala.", img: "images/bfb84bd0962e5b80018522535b64351d.jpg" },
+                    { name: "Veg Sandwich", price: 99, desc: "Fresh vegetables layered between toasted bread slices with mint chutney.", img: "images/659e210f3256daac3be3742c12bbf72a.jpg" },
+                    { name: "Mumbai Masala Sandwich", price: 99, desc: "Street-style grilled sandwich stuffed with potato, peas, spices and served with ketchup.", img: "images/wgriarm2cacfqmb8si1x.jpg" },
+                    { name: "Ghughri (Chana With Wheat)", price: 139, desc: "Unique Lucknowi street food  -  desi chana and whole wheat grains cooked with aromatic spices.", img: "images/bfb84bd0962e5b80018522535b64351d.jpg" },
+                    { name: "Ghughri (Green Peas)", price: 149, desc: "Savory green pea ghughri with onion, spices and a tangy lemon finish.", img: "images/bfb84bd0962e5b80018522535b64351d.jpg" },
+                    { name: "Veg Masala Maggi", price: 129, desc: "Everyone's favorite noodles tossed with garden-fresh vegetables and extra masala.", img: "images/rfydt6fgrsw0alonkyoh.jpg" }
+                ]
+            },
+            {
+                category: "Breakfast Combos & Bestsellers",
+                items: [
+                    { name: "Aloo Kachori 4pc w/ Chola", price: 159, desc: "Four crispy aloo kachoris served with spicy chole  -  a Lucknowi breakfast favorite.", img: "images/iuibohcgcn8mezojffwf.jpg" },
+                    { name: "Aloo Kachori With Chai", price: 199, desc: "Satisfying combo of crispy aloo kachoris paired with a hot cup of masala chai.", img: "images/iuibohcgcn8mezojffwf.jpg" },
+                    { name: "Upma With Mixed Sprout Chat", price: 209, desc: "Power-packed breakfast combo: warm upma paired with tangy mixed sprout chaat.", img: "images/upma_generated_png_1772360980579.png" },
+                    { name: "Bun Maska With Chai", price: 129, desc: "Classic morning combo  -  fresh buttery bun maska paired with a hot cup of chai.", img: "images/orgbkaasmsw390iqu2oj.jpg" },
+                    { name: "Thepla (2 Pcs) With Chai", price: 189, desc: "Nutritious methi theplas served with chutney and a comforting cup of chai.", img: "images/a92540ccf9cfcba887c5f90878b238eb.jpg" },
+                    { name: "Aloo Paratha With Chole", price: 129, desc: "Stuffed aloo paratha served with spicy chole. A filling and hearty breakfast combo.", img: "images/p0etl8ywojtl79ou1uj3.jpg" },
+                    { name: "Poha w/ Mixed Sprout Chat", price: 239, desc: "Full belly breakfast  -  Lucknowi poha paired with protein-rich mixed sprout chaat.", img: "images/wctvvewqyol9wnw5x9rq.jpg" },
+                    { name: "Sattu Paratha With Chole", price: 149, desc: "High-fiber sattu-stuffed paratha served with chole. Nutritious and filling.", img: "images/f543e2db0fe88bbe62a0ba5120d6a93d.jpg" },
+                    { name: "Makkua Paratha With Chai", price: 179, desc: "Specialty makkah paratha with bathua leaves, paired with a hot cup of chai.", img: "images/makkua_paratha.png" },
+                    { name: "Aloo Paratha & Bun Maska", price: 148, desc: "Best of both worlds  -  stuffed aloo paratha and buttery bun maska in one combo.", img: "images/p0etl8ywojtl79ou1uj3.jpg" }
+                ]
+            },
+            {
+                category: "Combo Meals & Khichdi",
+                items: [
+                    { name: "Dal Chawal Combo", price: 149, desc: "Homestyle dal served with steamed rice. Low spice, moderate salt, no maida used.", img: "images/1e97c7f5b595947e13aa9068bdc3e57e.jpg" },
+                    { name: "Kadhi Chawal", price: 149, desc: "Authentic yogurt-based kadhi with pakoras served over steamed rice. Comforting and wholesome.", img: "images/1e97c7f5b595947e13aa9068bdc3e57e.jpg" },
+                    { name: "Chole Chawal", price: 149, desc: "Spiced chickpea curry served with fragrant steamed rice. A satisfying protein-rich meal.", img: "images/bfb84bd0962e5b80018522535b64351d.jpg" },
+                    { name: "Kadhi With Tawa Roti (2pc)", price: 119, desc: "Yogurt-based kadhi with pakoras, paired with fresh tawa rotis. Low spice, no maida.", img: "images/kadhi_roti.png" },
+                    { name: "Moong Dal Khichdi (Ghee)", price: 199, desc: "Comforting khichdi made with moong dal and rice, enriched with pure desi ghee.", img: "images/1e97c7f5b595947e13aa9068bdc3e57e.jpg" },
+                    { name: "Masoor Dal Khichdi", price: 149, desc: "Light and nutritious khichdi made with red lentils. Easy to digest and wholesome.", img: "images/1e97c7f5b595947e13aa9068bdc3e57e.jpg" },
+                    { name: "Moong Dal Khichdi (Only Dal)", price: 179, desc: "Extra protein version  -  pure moong dal khichdi with minimal rice, topped with ghee.", img: "images/1e97c7f5b595947e13aa9068bdc3e57e.jpg" },
+                    { name: "Moong Dal Khichdi", price: 149, desc: "Classic comforting moong dal and rice khichdi, lightly spiced and easy on the stomach.", img: "images/1e97c7f5b595947e13aa9068bdc3e57e.jpg" }
+                ]
+            },
+            {
+                category: "Desserts & Drinks",
+                items: [
+                    { name: "Desi Dum Halwa (180gm)", price: 117, desc: "Traditional slow-cooked halwa made with desi ghee and dry fruits. Rich and aromatic.", img: "images/halwa.png" },
+                    { name: "Kimami Sewai (110gm)", price: 137, desc: "Rich vermicelli pudding made with milk, sugar, cardamom, and dry fruits. A festive favorite.", img: "images/aba230c2930500899e583165e4675a87.jpg" },
+                    { name: "Sheer Korma (Sewai 250ml)", price: 156, desc: "Rich sweet vermicelli pudding with milk, cardamom, and dry fruits. Served hot or cold.", img: "images/aba230c2930500899e583165e4675a87.jpg" },
+                    { name: "Gajar Ka Halwa (150 Gm)", price: 189, desc: "Winter special gajar ka halwa  -  made with fresh carrots, milk, and desi ghee.", img: "images/halwa.png" },
+                    { name: "Turmeric Milk (250ml)", price: 99, desc: "Healing golden milk made with turmeric, warm spices, and pure milk. A health booster.", img: "images/turmeric_milk.png" },
+                    { name: "Thandhai (250ml)", price: 139, desc: "Traditional spiced cold milk drink with almonds, fennel, rose petals, and saffron.", img: "images/thandhai_drink.png" },
+                    { name: "Chana Sattu (280ml)", price: 109, desc: "Refreshing Indian beverage made with roasted chickpea flour, black salt, and lemon juice. Cooling.", img: "images/chana_sattu_drink.png" },
+                    { name: "Chai", price: 69, desc: "Perfectly brewed masala chai with aromatic spices. Our signature cup of comfort.", img: "images/masala_chai.png" }
+                ]
+            },
+            {
+                category: "Specialized Categories",
+                items: [
+                    { name: "Navratri Thali", price: 349, desc: "Complete falahari thali for fasting  -  includes kuttu puri, aloo sabji, sabudana khichdi, and raita.", img: "images/navratri_thali.png" },
+                    { name: "Makhana Kheer", price: 199, desc: "Healthy fasting dessert made with roasted fox nuts simmered in sweetened milk with cardamom.", img: "images/aba230c2930500899e583165e4675a87.jpg" },
+                    { name: "Falahari Aloo (200ml)", price: 139, desc: "Spiced potatoes prepared the vrat way  -  rock salt, cumin, and green chillies. Fasting-friendly.", img: "images/p0etl8ywojtl79ou1uj3.jpg" },
+                    { name: "Veg Poha (Weight Mgmt)", price: 147, desc: "Low-calorie poha with minimal oil. Designed for weight management without losing flavor.", img: "images/wctvvewqyol9wnw5x9rq.jpg" },
+                    { name: "Mirchi Poha (Weight Mgmt)", price: 159, desc: "Spicy green chilli poha for weight management. Extra kick with controlled calories.", img: "images/wctvvewqyol9wnw5x9rq.jpg" },
+                    { name: "Cucumber Yogurt Blend", price: 129, desc: "Probiotic cucumber raita blend  -  fresh yogurt mixed with cucumber, cumin, and mint.", img: "images/cucumber_yogurt.png" },
+                    { name: "Oats Pro Drink", price: 141, desc: "Protein-rich oats beverage blended with milk and natural flavors. Filling and nutritious.", img: "images/zo5xoo0d0cgfuo2jz1qw.jpg" },
+                    { name: "Sprout Dry Fruit Chaat", price: 143, desc: "Premium energy chaat  -  mixed sprouts tossed with dry fruits, spices, and lemon.", img: "images/g9tlhdfneavk8zalefro.jpg" }
+                ]
+            }
+        ];
+
+        // Render Menu
+        const menuContainer = document.getElementById('menu-container');
+        menuData.forEach((cat) => {
+            const categorySection = document.createElement('div');
+            categorySection.className = 'space-y-8';
+            categorySection.innerHTML = `
+                <h3 class="font-heading font-bold text-2xl text-forest/90 flex items-center gap-3">
+                    <span class="w-8 h-1 bg-forest rounded-full"></span>
+                    ${cat.category}
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-2 gap-6">
+                    ${cat.items.map((item) => `
+                        <div class="bg-white rounded-[32px] overflow-hidden border border-forest/5 smooth-shadow flex flex-col md:flex-row hover:border-forest/20 transition-all hover:-translate-y-1">
+                            <div class="relative w-full md:w-48 h-48 overflow-hidden group">
+                                <img src="${item.img}" alt="${item.name}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+                                <span class="absolute top-4 left-4 bg-white/90 backdrop-blur text-forest font-extrabold px-3 py-1 rounded-full text-xs shadow-sm">&#8377;${item.price}</span>
+                            </div>
+                            <div class="p-6 flex-1 flex flex-col justify-between">
+                                <div class="space-y-2">
+                                    <h4 class="font-heading font-bold text-lg text-gray-900 leading-tight">${item.name}</h4>
+                                    <p class="text-sm text-gray-500 leading-relaxed font-medium line-clamp-2">${item.desc}</p>
+                                </div>
+                                <button onclick="orderWhatsApp('${item.name}')" class="mt-4 bg-forest/5 text-forest hover:bg-forest hover:text-white font-bold py-2.5 px-4 rounded-xl flex items-center justify-center gap-2 transition-all w-full text-sm">
+                                    <i data-lucide="message-circle" class="w-4 h-4"></i>
+                                    Add to WhatsApp Order
+                                </button>
+                            </div>
+                        </div>
+                    `).join('')}
+                </div>
+            `;
+            menuContainer.appendChild(categorySection);
+        });
+
+        // WhatsApp Order Function
+        function orderWhatsApp(itemName) {
+            const phoneNumber = "919044497001";
+            const message = `Hi The Healthy Stop! I want to order ${itemName} from your website. Please confirm availability.`;
+            const waUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+            window.location.href = waUrl;
+        }
+
+        // Re-initialize Lucide for dynamic elements
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
